@@ -1,0 +1,17 @@
+{
+  "name": "turn-budget",
+  "version": "0.1.0",
+  "description": "Trim oversized chat training examples to a token budget without destroying the supervised span: whole exchanges, no merged role boundaries, per-turn template scaffolding charged per turn.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["llm", "fine-tuning", "chat-template", "tokens", "sft", "dataset"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/turn-budget.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
